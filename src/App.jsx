@@ -11,7 +11,7 @@ import TimeConverter from "./pages/TimeConverter";
 import { WeightConverter } from "./pages/WeightConverter";
 import NumberSystemConverter from "./pages/NumberSystemConverter";
 import TemperatureConverter from "./pages/TemperatureConverter";
-import DiscountCalculator from "./pages/discountCalculator";
+import DiscountCalculator from "./pages/DiscountCalculator";
 import LengthConverter from "./pages/LengthConverter";
 import FinancialCalculator from "./pages/FinancialCalculator";
 
